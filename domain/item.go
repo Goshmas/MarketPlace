@@ -12,6 +12,7 @@ type Item struct {
 	createdAt int64
 	updatedAt int64
 }
+type ID string
 
 func (i *Item) Price() int {
 	return i.price
